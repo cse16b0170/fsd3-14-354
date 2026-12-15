@@ -1,4 +1,4 @@
-export const Books = [{
+export const books = [{
   picUrl:
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9r8LCkI511HTcKPRyHxGLfr_8aVwurDWuenlnfqk-E2Rukgsc_ZjHyAs&s=10",
   bname: "React Design Pattern",

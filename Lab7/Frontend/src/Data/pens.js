@@ -1,4 +1,4 @@
-export const Pens = [ {
+export const pens = [ {
   picUrl:
     "https://m.media-amazon.com/images/I/71xh6eJHcbL._AC_UL480_FMwebp_QL65_.jpg",
   bname: "React Design Pattern",

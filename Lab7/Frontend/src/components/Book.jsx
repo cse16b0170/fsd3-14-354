@@ -30,18 +30,3 @@ export default function Book(props) {
     </div>
   );
 }
-
-export default function App() {
-  return (
-    <>
-      <h1 className="page-title">React Book Store</h1>
-
-      <div className="container">
-        <Book book={b1} />
-        <Book book={b2} />
-        <Book book={b1} />
-        <Book book={b2} />
-      </div>
-    </>
-  );
-}
